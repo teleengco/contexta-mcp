@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "cc.contexta/contexta-mcp",
+  "title": "Contexta",
+  "description": "Persistent memory and knowledge graph for AI assistants — keyword + vector + graph search.",
+  "websiteUrl": "https://contexta.cc",
+  "repository": {
+    "url": "https://github.com/teleengco/contexta-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.contexta.cc/mcp"
+    }
+  ]
+}
