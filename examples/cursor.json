@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "contexta": {
+      "url": "https://mcp.contexta.cc/mcp",
+      "transport": "http"
+    }
+  }
+}
